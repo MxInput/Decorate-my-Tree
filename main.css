@@ -96,3 +96,25 @@ body {
 #writeBox {
     border-radius: 10px;
 }
+
+#formSubmit, #formCancel {
+    font-family: 'Outfit', serif;
+    padding: 2%;
+    border-radius: 10px;
+    background-color: #C5D86D;
+    border-style: hidden;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.20);
+}
+
+#formSubmit:hover, #formCancel:hover {
+    background-color: #a4b84c;
+    padding: 3%;
+}
+
+#message-div, #name-div {
+    margin: 20px;
+}
+
+#nameInput {
+    margin-left: 20.5px;
+}

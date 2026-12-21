@@ -31,15 +31,19 @@
                     <label><input type="radio" name="gift" value="gift3.png"><img src="Assets/gift3.png" alt="Gift 3"></label>
                 </div>
  
-                <label for="nameInput">Name</label>
-                <input id="nameInput" type="text" maxlength="30" required>
+                <div id="name-div">
+                    <label for="nameInput">Name</label>
+                    <input id="nameInput" type="text" maxlength="30" required>
+                </div>
+
+                <div id="message-div">
+                    <label for="messageInput">Message</label>
+                    <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+                </div>
+
+                <p class="note">* Anyone who visits can read this message</p>
  
-                <label for="messageInput">Message</label>
-                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
- 
-                <p class="note">Anyone who visits can read this message</p>
- 
-                <button type="submit">Place your gift on the tree :></button>
+                <button type="submit" id="formSubmit">Place your gift on the tree :></button>
                 <button type="button" id="formCancel" class="outline">Cancel :/</button>
             </form>
         </dialog>
