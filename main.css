@@ -17,6 +17,12 @@
     height: auto;
 }
 
+#snowman {
+    position: absolute;
+    top: 80px;
+    right: -2px;
+}
+
 #tree.placing {
     outline: 3px dashed rgb(243, 192, 26);
 }
@@ -67,7 +73,7 @@
 }
 
 body {
-    background-color: #F7F7F2;
+    background-color: #e6dbc3;
     font-family: 'Outfit', serif;
 }
 
