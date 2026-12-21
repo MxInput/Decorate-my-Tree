@@ -7,11 +7,50 @@
         <link rel="stylesheet" href="main.css">
     </head>
     <body>
-        <h1> Send me gifts! :></h1>
+        <h1>Send me gifts! :></h1>
         <p id="count">0 gifts!</p>
-        <p id="hint" hidden>Click where on the tree you want to place your gift!</p>
-        <img id="treeImg" src="Assets/tree.png" alt="christmas tree">
+ 
+        <div id="tree">
+            <img id="treeImage" src="Assets/tree.png" alt="The tree">
+        </div>
+ 
         <button id="hangButton">Leave me a gift!</button>
         <button id="cancelButton" class="outline" hidden>Cancel :/</button>
+        <p id="hint" hidden>Click where on the tree you want to place your gift!</p>
+ 
+        <dialog id="writeBox">
+            <form id="form">
+                <h2>Place gift :3</h2>
+ 
+                <p>Pick a gift:</p>
+                <div id="picker">
+                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="Assets/gift1.png" alt="Gift 1"></label>
+                    <label><input type="radio" name="gift" value="gift2.png"><img src="Assets/gift2.png" alt="Gift 2"></label>
+                    <label><input type="radio" name="gift" value="gift3.png"><img src="Assets/gift3.png" alt="Gift 3"></label>
+                </div>
+ 
+                <label for="nameInput">Name</label>
+                <input id="nameInput" type="text" maxlength="30" required>
+ 
+                <label for="messageInput">Message</label>
+                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+ 
+                <p class="note">Anyone who visits can read this message</p>
+ 
+                <button type="submit">Place your gift on the tree :></button>
+                <button type="button" id="formCancel" class="outline">Cancel :/</button>
+            </form>
+        </dialog>
+ 
+        <dialog id="readBox">
+            <img id="readGift" alt="" width="80">
+            <p id="readMessage"></p>
+            <p id="readName" class="note"></p>
+            <button id="closeButton" class="outline">Close</button>
+        </dialog>
+ 
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="script.js"></script>
     </body>
 </html>
