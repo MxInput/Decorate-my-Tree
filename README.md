@@ -6,4 +6,4 @@ A website with a Christmas tree that you can add messages to and a waving snowma
 
 This project was done for Advent and helped me learn more about CSS, databases, and Javascript.
 
-The website is viewable here: add ltr
+The website is viewable here: https://mxinput.github.io/Decorate-my-Tree/
