@@ -1,6 +1,6 @@
 <img width="1916" height="933" alt="decorate" src="https://github.com/user-attachments/assets/f82459a0-d628-4137-9391-8d29b8e42f4d" />
 
-## Desks about what I like
+## Decorate my Tree
 
 A website with a Christmas tree that you can add messages to and a waving snowman. 
 
